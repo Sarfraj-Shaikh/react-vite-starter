@@ -10,6 +10,7 @@ const App = () => {
   return (
     <>
       <Routes>
+        
         {/* MAIN PAGE */}
         <Route path="/" element={<h1>Home Page</h1>} />
 
@@ -22,6 +23,7 @@ const App = () => {
             </Suspense>
           }
         />
+
       </Routes>
       <Toaster />
     </>
