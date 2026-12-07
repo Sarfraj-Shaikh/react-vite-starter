@@ -10,7 +10,7 @@ const App = () => {
   return (
     <>
       <Routes>
-        
+
         {/* MAIN PAGE */}
         <Route path="/" element={<h1>Home Page</h1>} />
 
@@ -18,7 +18,7 @@ const App = () => {
         <Route
           path="*"
           element={
-            <Suspense fallback={<div className="w-full min-h-dvh p-5"> <Skeleton active /> </div>}>
+            <Suspense fallback={<div className="w-full min-h-dvh p-5"> <Skeleton active  /> </div>}>
               <NotFound />
             </Suspense>
           }
