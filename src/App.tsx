@@ -7,6 +7,7 @@ import { Skeleton } from "antd";
 const NotFound = lazy(() => import("./pages/NotFound"));
 
 const App = () => {
+
   return (
     <>
       <Routes>
@@ -18,7 +19,7 @@ const App = () => {
         <Route
           path="*"
           element={
-            <Suspense fallback={<div className="w-full min-h-dvh p-5"> <Skeleton active  /> </div>}>
+            <Suspense fallback={<div className="w-full min-h-dvh p-5"> <Skeleton active /> </div>}>
               <NotFound />
             </Suspense>
           }
